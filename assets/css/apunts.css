@@ -190,6 +190,9 @@ a:hover { color: var(--enllac-hover); text-decoration-thickness: 2px; }
 .resultat tr.tancat .nom { color: var(--tinta-suau); }
 
 .peu-consulta { font-family: var(--font-mono); font-size: 0.9rem; color: var(--tinta-suau); margin: 0.8rem 0 0; }
+.modul-titol { font-family: var(--font-mono); font-weight: 500; font-size: 1.05rem; color: var(--coral); margin: 2.5rem 0 0.4rem; }
+.modul-titol:first-of-type { margin-top: 0.5rem; }
+.modul-titol span { font-family: var(--font-titol); font-weight: 700; color: var(--tinta); margin-left: 0.4em; }
 
 /* Una sola entrada orquestrada: les files apareixen en ordre */
 @media (prefers-reduced-motion: no-preference) {

@@ -4,7 +4,12 @@
 title: Programació
 professora: Clàudia Reina
 curs: 2026-27
-modul: M0485
+modul: M0485 i M0487
+moduls:
+  - codi: M0485
+    nom: Programació
+  - codi: M0487
+    nom: Entorns de desenvolupament
 cicle: DAMvi i DAW
 institut: Institut Sabadell
 lang: ca

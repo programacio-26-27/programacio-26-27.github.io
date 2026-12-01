@@ -20,17 +20,20 @@
 </header>
 
 <main class="blocs">
-  {% assign total = 0 %}
-  {% for b in site.data.blocs %}{% assign total = total | plus: b.hores %}{% endfor %}
   <h2 class="blocs-titol">Blocs d'aprenentatge</h2>
-  <p class="consulta" aria-hidden="true"><span class="prompt">jshell&gt;</span> {{ site.modul }}.blocs()<span class="cursor"></span></p>
+  {% for m in site.moduls %}
+  {% assign blocs = site.data.blocs | where: "modul", m.codi %}
+  {% assign total = 0 %}
+  {% for b in blocs %}{% assign total = total | plus: b.hores %}{% endfor %}
+  <h3 class="modul-titol">{{ m.codi }} <span>{{ m.nom }}</span></h3>
+  <p class="consulta" aria-hidden="true"><span class="prompt">jshell&gt;</span> {{ m.codi }}.blocs(){% if forloop.first %}<span class="cursor"></span>{% endif %}</p>
 
   <table class="resultat">
     <thead>
       <tr><th scope="col">BA</th><th scope="col">Bloc</th><th scope="col">RA</th><th scope="col" class="num">Hores</th><th scope="col"><span class="sr">Estat</span></th></tr>
     </thead>
     <tbody>
-    {% for b in site.data.blocs %}
+    {% for b in blocs %}
       {% if b.url and b.url != "" %}
       <tr class="obert" style="--i: {{ forloop.index }}">
         <td class="ba">{{ b.ba }}</td>
@@ -51,7 +54,8 @@
     {% endfor %}
     </tbody>
   </table>
-  <p class="peu-consulta">$1 ==> {{ site.data.blocs | size }} blocs, {{ total }} hores en total</p>
+  <p class="peu-consulta">$1 ==> {{ blocs | size }} blocs, {{ total }} hores en total</p>
+  {% endfor %}
 
 </main>
 

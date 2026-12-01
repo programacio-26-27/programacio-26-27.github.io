@@ -10,7 +10,8 @@ Funciona igual que el de Bases de dades. **Ha de ser públic**: si és privat, l
 ## Editar la portada
 
 - Nom, curs, mòdul i institut: `_config.yml`.
-- Llista de blocs: `_data/blocs.yml`. Per obrir una BA, posa l'adreça del seu repo a `url` (per exemple `url: /funcions/`). Si `url` està buit, surt com a "Properament". Si `ra` està buit, surt un guió.
+- Mòduls de la portada (M0485 i M0487): `moduls` a `_config.yml`.
+- Llista de blocs: `_data/blocs.yml`. Cada bloc té `modul`, que diu a quina taula va. Per obrir una BA, posa l'adreça del seu repo a `url` (per exemple `url: /funcions/`). Si `url` està buit, surt com a "Properament". Si `ra` està buit, surt un guió.
 
 ## Afegir una BA nova
 

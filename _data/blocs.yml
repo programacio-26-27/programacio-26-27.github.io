@@ -2,27 +2,46 @@
 # Quan publiquis una BA nova, posa-hi l'adreça del seu repo a "url"
 # (per exemple: /funcions/). Si "url" està buit, surt com a "Properament".
 # Si "ra" està buit, surt un guió.
+# "modul" diu a quina taula de la portada va (M0485 o M0487).
 
-- ba: BA1
+- modul: M0485
+  ba: BA1
   nom: Fonaments i estructures de dades
   ra:
   hores: 65
   url: /fonaments/
 
-- ba: BA2
+- modul: M0485
+  ba: BA2
   nom: Programació modular i proves
   ra:
   hores: 30
   url:
 
-- ba: BA3
+- modul: M0485
+  ba: BA3
   nom: Fitxers, XML i JSON
   ra:
   hores: 40
   url:
 
-- ba: BA4
+- modul: M0485
+  ba: BA4
   nom: Programació orientada a objectes
   ra:
   hores: 63
+  url:
+
+- modul: M0487
+  ba: BA1
+  nom: Entorns de desenvolupament
+  ra:
+  hores: 33
+  url:
+
+- modul: M0487
+  ba: BA2
+  nom: Diagrames UML
+  ra:
+  hores: 33
   url:
